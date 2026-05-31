@@ -1,0 +1,32 @@
+# ╔══════════════════════════════════════════════════════╗
+# ║       MaktabAI Bot — Kutubxonalar Ro'yxati           ║
+# ║    requirements.txt  |  Python 3.10+                 ║
+# ╚══════════════════════════════════════════════════════╝
+#
+# O'rnatish:
+#   pip install -r requirements.txt
+#
+# cPanel virtual muhit uchun:
+#   python -m pip install -r requirements.txt
+
+# ─── Telegram Bot Freymvorki ────────────────────────────
+aiogram==3.13.1
+
+# ─── Veb-server (Webhook) ──────────────────────────────
+aiohttp==3.10.10
+aiohttp-wsgi==0.10.1          # cPanel Passenger WSGI uchun ko'prik
+
+# ─── Google Gemini AI ──────────────────────────────────
+google-generativeai==0.8.3
+
+# ─── Muhit o'zgaruvchilari (.env fayl) ─────────────────
+python-dotenv==1.0.1
+
+# ─── Asinxron HTTP so'rovlar ────────────────────────────
+aiofiles==24.1.0
+
+# ─── Standart kutubxonalar (alohida o'rnatish shart emas)
+# asyncio   — Python standart kutubxonasida mavjud
+# sqlite3   — Python standart kutubxonasida mavjud
+# json      — Python standart kutubxonasida mavjud
+# logging   — Python standart kutubxonasida mavjud
